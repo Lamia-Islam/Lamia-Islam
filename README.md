@@ -1,6 +1,6 @@
 # Hi, I'm Lamia Islam
 
-Final-year B.Sc. student in Information and Communication Engineering at Pabna University of Science and Technology, Bangladesh. I work on machine learning for robotics, medical vision and driver-state monitoring, and I am a peer reviewer for IEEE conferences.
+ICE graduate. I work on machine learning for robotics, medical vision and driver-state monitoring.
 
 ## What I work on
 
