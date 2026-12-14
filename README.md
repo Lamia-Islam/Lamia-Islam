@@ -13,6 +13,7 @@ ICE graduate building machine learning for robotics and medical imaging.
 
 | Repository | What it is |
 |---|---|
+| [multi-robot-victim-search](https://github.com/Lamia-Islam/multi-robot-victim-search) | Three ROS 2 robots searching for earthquake victims (IEEE ICCIT 2026) |
 | [wound-benchmark-validity](https://github.com/Lamia-Islam/wound-benchmark-validity) | Wound-segmentation benchmark work |
 | [Surgical-Vision](https://github.com/Lamia-Islam/Surgical-Vision) | Surgical vision code |
 | [surgical-vision-ros2](https://github.com/Lamia-Islam/surgical-vision-ros2) | ROS 2 version of the surgical vision system |
