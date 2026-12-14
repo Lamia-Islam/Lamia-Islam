@@ -1,6 +1,6 @@
 # Hi, I'm Lamia Islam
 
-ICE graduate. I work on machine learning for robotics, medical vision and driver-state monitoring.
+ICE graduate building machine learning for robotics and medical imaging.
 
 ## What I work on
 
